@@ -1,0 +1,17 @@
+
+> sales-crm-backend@1.0.0 test:e2e
+> jest --config ./test/jest-e2e.json
+
+(node:23048) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+PASS test/api-all-endpoints.e2e-spec.ts (27.123 s)
+(node:23048) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+PASS test/concurrency.e2e-spec.ts
+(node:23048) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+PASS test/app.e2e-spec.ts
+
+Test Suites: 3 passed, 3 total
+Tests:       2 todo, 137 passed, 139 total
+Snapshots:   0 total
+Time:        33.356 s, estimated 35 s
+Ran all test suites.

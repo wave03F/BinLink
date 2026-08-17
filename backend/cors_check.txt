@@ -1,0 +1,28 @@
+STATUS:200
+HEADERS:{
+  "access-control-allow-credentials": "true",
+  "access-control-allow-origin": "http://localhost:3001",
+  "connection": "keep-alive",
+  "content-length": "1346",
+  "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests",
+  "content-type": "application/json; charset=utf-8",
+  "cross-origin-opener-policy": "same-origin",
+  "cross-origin-resource-policy": "same-origin",
+  "date": "Thu, 13 Aug 2026 09:25:33 GMT",
+  "etag": "W/\"542-eb/+cgZX/pnuFrTe50Ugn2k3ksc\"",
+  "keep-alive": "timeout=5",
+  "origin-agent-cluster": "?1",
+  "referrer-policy": "no-referrer",
+  "strict-transport-security": "max-age=31536000; includeSubDomains",
+  "vary": "Origin",
+  "x-content-type-options": "nosniff",
+  "x-dns-prefetch-control": "off",
+  "x-download-options": "noopen",
+  "x-frame-options": "SAMEORIGIN",
+  "x-permitted-cross-domain-policies": "none",
+  "x-ratelimit-limit": "100",
+  "x-ratelimit-remaining": "98",
+  "x-ratelimit-reset": "26",
+  "x-xss-protection": "0"
+}
+BODY:{"success":true,"data":{"user":{"id":"c0d5637e-7f14-468d-bef6-37783322bf26","email":"admin@example.com","firstName":"System","lastName":"Admin","phone":"0800000001","avatar":null,"status":"ACTIVE","ro

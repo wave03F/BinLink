@@ -1,0 +1,4 @@
+
+> sales-crm-frontend@1.0.0 dev
+> next dev --port 3001
+

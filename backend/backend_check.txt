@@ -1,0 +1,42 @@
+STATUS: 200
+BODY: {
+  "success": true,
+  "data": {
+    "user": {
+      "id": "c0d5637e-7f14-468d-bef6-37783322bf26",
+      "email": "admin@example.com",
+      "firstName": "System",
+      "lastName": "Admin",
+      "phone": "0800000001",
+      "avatar": null,
+      "status": "ACTIVE",
+      "roles": [
+        "ADMIN"
+      ],
+      "permissions": [
+        "customers:create",
+        "customers:read",
+        "customers:update",
+        "customers:delete",
+        "contacts:create",
+        "contacts:read",
+        "contacts:update",
+        "contacts:delete",
+        "leads:create",
+        "leads:read",
+        "leads:update",
+        "leads:delete",
+        "leads:convert",
+        "deals:create",
+        "deals:read",
+        "deals:update",
+        "deals:delete",
+        "deals:change_stage",
+        "products:create",
+        "products:read",
+        "products:update",
+        "products:delete",
+        "quotations:create",
+        "quotations:read",
+        "quotations:update",
+        "quotatio

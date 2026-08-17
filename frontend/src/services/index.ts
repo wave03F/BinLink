@@ -1,0 +1,16 @@
+export { authService } from './auth.service';
+export { customerService } from './customer.service';
+export { leadService } from './lead.service';
+export { dealService } from './deal.service';
+export { quotationService } from './quotation.service';
+export { dashboardService } from './dashboard.service';
+export { pipelineService } from './pipeline.service';
+export { activityService } from './activity.service';
+export { taskService } from './task.service';
+export { productService } from './product.service';
+export { notificationService } from './notification.service';
+export { contactService } from './contact.service';
+export { userService } from './user.service';
+export { reportService } from './report.service';
+export { settingsService } from './settings.service';
+export type { PaginatedResponse, PaginationParams, PaginationMeta } from './types';

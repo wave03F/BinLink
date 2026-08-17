@@ -1,0 +1,3 @@
+sales-crm-postgres Up 28 seconds (healthy)
+sales-crm-redis Up 29 seconds (healthy)
+sales-crm-minio Up 28 seconds
