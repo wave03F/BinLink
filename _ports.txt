@@ -1,0 +1,7 @@
+  TCP    0.0.0.0:5433           0.0.0.0:0              LISTENING       25584
+  TCP    0.0.0.0:6379           0.0.0.0:0              LISTENING       25584
+  TCP    [::]:5433              [::]:0                 LISTENING       25584
+  TCP    [::]:6379              [::]:0                 LISTENING       25584
+  TCP    [::1]:5433             [::]:0                 LISTENING       28068
+  TCP    [::1]:6379             [::]:0                 LISTENING       28068
+  UDP    0.0.0.0:65433          *:*                                    4684

@@ -24,7 +24,7 @@ export function useChangePassword() {
   });
 }
 
-export function usePipelines() {
+export function useSettingsPipelines() {
   return useQuery({
     queryKey: ['settings', 'pipelines'],
     queryFn: () => settingsService.getPipelines(),

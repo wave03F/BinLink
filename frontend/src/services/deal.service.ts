@@ -14,9 +14,14 @@ export interface Deal {
   stageId: string;
   ownerId: string | null;
   customerId: string | null;
+  leadId: string | null;
+  wonAt: string | null;
+  lostAt: string | null;
+  lostReason: string | null;
   customer: { id: string; companyName: string; customerCode: string } | null;
   contact: { id: string; firstName: string; lastName: string } | null;
   owner: { id: string; firstName: string; lastName: string } | null;
+  lead: { id: string; leadCode: string; title: string } | null;
   stage: { id: string; name: string; color: string; order: number } | null;
   pipeline: { id: string; name: string } | null;
   createdAt: string;

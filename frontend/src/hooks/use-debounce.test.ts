@@ -1,10 +1,8 @@
-/**
- * @jest-environment jsdom
- */
 import { renderHook, act } from '@testing-library/react';
+import { vi } from 'vitest';
 import { useDebounce } from './use-debounce';
 
-jest.useFakeTimers();
+vi.useFakeTimers();
 
 describe('useDebounce', () => {
   it('returns initial value immediately', () => {
@@ -32,7 +30,7 @@ describe('useDebounce', () => {
     rerender({ value: 'world' });
 
     act(() => {
-      jest.advanceTimersByTime(300);
+      vi.advanceTimersByTime(300);
     });
 
     expect(result.current).toBe('world');
@@ -45,18 +43,18 @@ describe('useDebounce', () => {
     );
 
     rerender({ value: 'ab' });
-    act(() => { jest.advanceTimersByTime(100); });
+    act(() => { vi.advanceTimersByTime(100); });
 
     rerender({ value: 'abc' });
-    act(() => { jest.advanceTimersByTime(100); });
+    act(() => { vi.advanceTimersByTime(100); });
 
     rerender({ value: 'abcd' });
-    act(() => { jest.advanceTimersByTime(299); });
+    act(() => { vi.advanceTimersByTime(299); });
 
     // Still not updated
     expect(result.current).toBe('a');
 
-    act(() => { jest.advanceTimersByTime(1); });
+    act(() => { vi.advanceTimersByTime(1); });
     // Now updated to latest
     expect(result.current).toBe('abcd');
   });

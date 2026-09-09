@@ -33,6 +33,7 @@ export interface Quotation {
   customer: { id: string; companyName: string; customerCode: string } | null;
   contact: { id: string; firstName: string; lastName: string } | null;
   creator: { id: string; firstName: string; lastName: string } | null;
+  deal: { id: string; dealCode: string; title: string } | null;
   items: QuotationItem[];
   createdAt: string;
   updatedAt: string;

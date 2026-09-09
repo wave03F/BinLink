@@ -26,7 +26,7 @@ export default function LeadDetailPage() {
     try {
       await convertMutation.mutateAsync({
         id,
-        payload: { dealTitle: lead.title, dealValue: lead.estimatedValue },
+        payload: { dealTitle: lead.title, dealValue: lead.estimatedValue ?? undefined },
       });
       toast.success('Lead converted to deal successfully');
       router.push('/dashboard/deals');

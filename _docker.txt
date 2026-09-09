@@ -1,0 +1,13 @@
+sales-crm-postgres-verify Up 25 minutes
+api-gateway Up 27 minutes (healthy)
+notification-service Up 27 minutes (healthy)
+auth-service Up 27 minutes (healthy)
+kafka Up 26 minutes (healthy)
+postgres-expiry Up 27 minutes (healthy)
+postgres-auth Up 27 minutes (healthy)
+postgres-recipient Up 27 minutes (healthy)
+postgres-analytics Up 27 minutes (healthy)
+postgres-listing Up 27 minutes (healthy)
+postgres-reservation Up 27 minutes (healthy)
+redis Up 27 minutes (healthy)
+zookeeper Up 27 minutes (healthy)

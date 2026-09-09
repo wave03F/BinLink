@@ -134,15 +134,15 @@ export default function QuotationDetailPage() {
               <span className="text-gray-500">Subtotal</span>
               <span className="font-medium text-gray-900 w-32 text-right">{formatCurrency(quotation.subtotal || 0)}</span>
             </div>
-            {(quotation.discountTotal || quotation.discount) && (
+            {quotation.discount > 0 && (
               <div className="flex gap-8">
                 <span className="text-gray-500">Discount</span>
-                <span className="font-medium text-red-600 w-32 text-right">-{formatCurrency(quotation.discountTotal || quotation.discount || 0)}</span>
+                <span className="font-medium text-red-600 w-32 text-right">-{formatCurrency(quotation.discount)}</span>
               </div>
             )}
             <div className="flex gap-8">
               <span className="text-gray-500">Tax (VAT)</span>
-              <span className="font-medium text-gray-900 w-32 text-right">{formatCurrency(quotation.taxTotal || quotation.tax || 0)}</span>
+              <span className="font-medium text-gray-900 w-32 text-right">{formatCurrency(quotation.tax || 0)}</span>
             </div>
             <div className="mt-1 pt-2 border-t border-gray-100 flex gap-8">
               <span className="font-semibold text-gray-900">Grand Total</span>

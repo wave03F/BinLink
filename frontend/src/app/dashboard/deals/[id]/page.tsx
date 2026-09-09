@@ -85,7 +85,9 @@ export default function DealDetailPage() {
             } />
             <InfoRow label="Probability" value={deal.probability != null ? `${deal.probability}%` : '—'} />
             <InfoRow label="Created" value={formatDate(deal.createdAt)} />
-            {deal.closedAt && <InfoRow label="Closed" value={formatDate(deal.closedAt)} />}
+            {(deal.wonAt || deal.lostAt) && (
+              <InfoRow label="Closed" value={formatDate((deal.wonAt ?? deal.lostAt) as string)} />
+            )}
             {deal.lostReason && <InfoRow label="Lost Reason" value={deal.lostReason} />}
           </div>
         </div>

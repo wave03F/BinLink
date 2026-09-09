@@ -1,0 +1,51 @@
+sales-crm-postgres-verify | Up 26 minutes | 0.0.0.0:5439->5432/tcp, [::]:5439->5432/tcp
+api-gateway | Up 28 minutes (healthy) | 0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+reservation-service | Exited (3) 27 minutes ago | 
+expiry-scheduler | Exited (3) 27 minutes ago | 
+listing-service | Exited (3) 27 minutes ago | 
+notification-service | Up 28 minutes (healthy) | 0.0.0.0:8005->8005/tcp, [::]:8005->8005/tcp
+matching-service | Exited (3) 28 minutes ago | 
+recipient-service | Exited (3) 27 minutes ago | 
+impact-analytics | Exited (3) 27 minutes ago | 
+kafka-init | Exited (0) 8 days ago | 
+auth-service | Up 28 minutes (healthy) | 8008/tcp
+kafka | Up 27 minutes (healthy) | 0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp
+postgres-expiry | Up 28 minutes (healthy) | 0.0.0.0:5435->5432/tcp, [::]:5435->5432/tcp
+postgres-auth | Up 28 minutes (healthy) | 0.0.0.0:5438->5432/tcp, [::]:5438->5432/tcp
+postgres-recipient | Up 28 minutes (healthy) | 0.0.0.0:5437->5432/tcp, [::]:5437->5432/tcp
+postgres-analytics | Up 28 minutes (healthy) | 0.0.0.0:5436->5432/tcp, [::]:5436->5432/tcp
+postgres-listing | Up 28 minutes (healthy) | 0.0.0.0:5433->5432/tcp, [::]:5433->5432/tcp
+postgres-reservation | Up 28 minutes (healthy) | 0.0.0.0:5434->5432/tcp, [::]:5434->5432/tcp
+redis | Up 28 minutes (healthy) | 0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp
+zookeeper | Up 28 minutes (healthy) | 0.0.0.0:2181->2181/tcp, [::]:2181->2181/tcp
+sales-crm-postgres | Exited (0) 3 weeks ago | 
+sales-crm-redis | Exited (0) 3 weeks ago | 
+sales-crm-minio | Exited (0) 3 weeks ago | 
+cross-bordertradecompliancelanded-costengine-db-1 | Exited (0) 5 weeks ago | 
+pmw-postgres | Exited (0) 6 weeks ago | 
+pmw-redis | Exited (0) 6 weeks ago | 
+com7-hr-db | Exited (0) 7 weeks ago | 
+com7-hr-seed | Created | 
+kiradesk-postgres | Exited (0) 7 weeks ago | 
+kiradesk-minio | Exited (0) 7 weeks ago | 
+kiradesk-redis | Exited (0) 7 weeks ago | 
+helpdesk-db | Exited (0) 8 weeks ago | 
+devflow-kafka-ui | Exited (143) 4 months ago | 
+devflow-postgres | Exited (0) 4 months ago | 
+devflow-redis | Exited (0) 4 months ago | 
+devflow-kafka | Exited (143) 4 months ago | 
+ecommerce-postgres-inventory | Exited (0) 7 weeks ago | 
+ecommerce-postgres-gateway | Exited (0) 7 weeks ago | 
+ecommerce-rabbitmq | Exited (0) 7 weeks ago | 
+ecommerce-postgres-order | Exited (0) 7 weeks ago | 
+ecommerce-redis | Exited (0) 7 weeks ago | 
+skillr_learning_api | Exited (137) 5 months ago | 
+skillr_learning_postgres | Exited (0) 5 months ago | 
+skllr-backend-app-1 | Exited (137) 7 months ago | 
+skllr-backend-db-1 | Exited (0) 7 months ago | 
+skillr_auth_api | Exited (137) 7 months ago | 
+skillr_auth_postgres | Exited (0) 7 months ago | 
+vector | Exited (255) 9 months ago | 0.0.0.0:514->514/tcp, 0.0.0.0:514->514/udp
+fastapi-backend | Exited (255) 9 months ago | 0.0.0.0:8000->8000/tcp
+opensearch-dashboards | Exited (255) 9 months ago | 0.0.0.0:5601->5601/tcp
+opensearch | Exited (255) 9 months ago | 0.0.0.0:9200->9200/tcp, 9300/tcp, 0.0.0.0:9600->9600/tcp, 9650/tcp
