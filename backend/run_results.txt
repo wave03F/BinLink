@@ -1,1 +1,13 @@
-TEST
+PASS src/quotations/quotations.service.spec.ts (15.268 s)
+PASS src/common/guards/permissions.guard.spec.ts (16.777 s)
+PASS src/common/guards/roles.guard.spec.ts (17.465 s)
+PASS src/customers/customers.service.spec.ts (18.996 s)
+PASS src/leads/leads.service.spec.ts (19.043 s)
+PASS src/deals/deals.service.spec.ts (19.225 s)
+PASS src/auth/auth.controller.spec.ts (19.699 s)
+PASS src/auth/auth.service.spec.ts (20.471 s)
+
+Test Suites: 8 passed, 8 total
+Tests:       65 passed, 65 total
+Snapshots:   0 total
+Time:        23.213 s
